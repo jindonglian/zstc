@@ -1,0 +1,5 @@
+{
+  "name": "BJTU Dining Simulation System",
+  "description": "A simulation system for university canteen dining behavior, including queuing, seating, and flow analysis.",
+  "requestFramePermissions": []
+}
